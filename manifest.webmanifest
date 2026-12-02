@@ -1,0 +1,16 @@
+{
+  "name": "कुटुंब सर्वेक्षण — मोरया महिला प्रतिष्ठान",
+  "short_name": "कुटुंब सर्वेक्षण",
+  "description": "मोरया महिला प्रतिष्ठान, मावळ — कुटुंब सर्वेक्षण व आरोग्य जनजागृती",
+  "lang": "mr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF7F2",
+  "theme_color": "#8E1B16",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
